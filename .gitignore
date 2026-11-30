@@ -1,0 +1,11 @@
+
+# Documentos que no se subirán a GitHub
+*.pdf
+*.doc
+*.docx
+
+# Archivos generados por Maven
+target/
+
+# Bases de datos locales
+*.mv.db
